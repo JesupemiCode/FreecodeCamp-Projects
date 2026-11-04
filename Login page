@@ -1,0 +1,22 @@
+# Artisan Shop – Login Page
+
+A modern and user-friendly login page designed for an online artisan marketplace where customers can explore and purchase unique handmade products.
+
+### Features
+- Clean and professional login interface.
+- Email address and password input fields.
+- Remember Me checkbox.
+- Forgot Password link.
+- Create Account link.
+- HTML form validation using required fields and email input types.
+- Responsive layout for different screen sizes.
+- Grey and blue colour scheme.
+
+### Technologies Used
+- **HTML5:** Used to structure the login page and create the form elements.
+- **CSS3:** Used to style the page, create layouts, add hover effects and make the design responsive.
+
+### Project Purpose
+The purpose of this project was to develop a professional login interface while practising HTML and CSS skills, focusing on user experience, accessibility and responsive web design.
+
+**Note:** This project is a front-end demonstration. It does not currently include backend authentication.
